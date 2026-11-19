@@ -128,7 +128,7 @@
             return { ans: Math.round(eval(x)*1e8)/1e8,
                     diff: left - right}
           }
-          var tx = 0 , ct = 0, a = {ans: '', diff: ''}
+          var tx = 1e11 , ct = 0, a = {ans: '', diff: ''}
           var solved, ov=0, b = 1e20, ct2 = 0
           var ls1 = false, ls2 = true
           do{
@@ -150,10 +150,8 @@
               }else{
                 ls2 = ls1
                 ct2 = 0
-                //b/=10
               }
             }
-              
             ct++
           }while(!solved && ct < 1e3);
           var exact, eq = inputVal.value
